@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barely Buns | Croissants and bread in Springfield, IL</title>
+<meta name="description" content="Croissants, cinnamon rolls and sourdough from a Springfield, Illinois home bakery. Order a day ahead, pick up Thursday to Saturday.">
+<meta name="robots" content="noindex"><!-- Demo only: remove at launch -->
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@800;900&family=Sofia+Sans:wght@400;600;700&display=swap">
+<style>
+:root{
+  color-scheme:light;
+  --butter:#f7c95c; --ink:#1b1916; --soft:#5c564d; --line:#dedad2; --blue:#1b3f9c; --blue-deep:#142f76;
+  --display:"Sofia Sans Extra Condensed","Arial Narrow",Arial,sans-serif;
+  --gutter:max(5vw,16px);
+}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:66px}
+body{background:#fff;color:var(--ink);font:17px/1.55 "Sofia Sans",system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1200px;margin-inline:auto}
+section,footer{padding:clamp(56px,7vw,96px) var(--gutter)}
+h1,h2,h3{font-family:var(--display);font-weight:900;line-height:1;text-wrap:balance}
+h1{font-size:clamp(42px,5.4vw,68px)}
+h2{font-size:clamp(38px,4.4vw,56px)}
+h3{font-size:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 24px;border:2px solid var(--blue);border-radius:6px;background:var(--blue);color:#fff;font:700 17px/1.2 "Sofia Sans",system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--blue-deep);border-color:var(--blue-deep)}
+.btn.line{background:none;color:var(--ink);border-color:var(--ink)}
+.btn.line:hover{background:var(--ink);color:#fff}
+
+/* Header */
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);padding:10px var(--gutter)}
+header .wrap{display:flex;align-items:center;gap:28px}
+.mark{font-family:var(--display);font-weight:900;text-decoration:none;line-height:.78;font-size:40px;margin-right:auto}
+.mark small{display:block;font-size:20px;font-weight:800}
+nav{display:flex;gap:26px}
+nav a{text-decoration:none;font-weight:600;padding:10px 0}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+
+/* Hero */
+.hero{padding:0;background:var(--butter)}
+.hero img{width:100%;height:clamp(230px,48vh,540px);object-fit:cover;object-position:0 60%}
+.wrap.pitch{max-width:calc(1200px + 2*var(--gutter))}
+.pitch{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 64px;align-items:end;padding:clamp(28px,3.4vw,44px) var(--gutter)}
+.pitch p{margin-bottom:18px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+
+/* Lineup */
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px 40px;margin-bottom:28px}
+.head p{color:var(--soft);max-width:44ch}
+.tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-bottom:1px solid var(--line)}
+.tabs button{font:600 17px/1.25 "Sofia Sans",system-ui,sans-serif;color:var(--soft);background:none;border:0;border-bottom:4px solid transparent;padding:12px 8px 14px;min-height:48px;cursor:pointer}
+.tabs button:hover{color:var(--ink)}
+.tabs [aria-selected=true]{color:var(--ink);font-weight:700;border-color:var(--butter)}
+.bake{display:grid;grid-template-columns:minmax(0,480px) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;padding-top:32px}
+.bake[hidden]{display:none}
+.bake>img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.bake h3{font-size:clamp(40px,4.6vw,60px)}
+.price{font:800 34px/1 var(--display);margin:10px 0 16px}
+dl{margin:24px 0 28px;border-top:1px solid var(--line)}
+dl div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:11px 0;border-bottom:1px solid var(--line)}
+dt{color:var(--soft)}
+dd{font-weight:600}
+.more{margin-top:clamp(48px,6vw,72px)}
+.more ul{list-style:none;padding:0;margin-top:16px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:64px}
+.more li{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-bottom:1px solid var(--line)}
+.more b{font-variant-numeric:tabular-nums}
+
+/* Box */
+.box{background:var(--butter)}
+.box .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:clamp(32px,6vw,88px);align-items:center}
+.box img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.box ul{list-style:none;padding:0;margin:22px 0 28px;font-size:19px}
+.box li{display:flex;gap:16px;padding:7px 0;border-bottom:1px solid #1b191633}
+.box li b{width:2ch;text-align:right;font-variant-numeric:tabular-nums}
+
+/* Order */
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 48px;margin:32px 0}
+.steps li{border-top:4px solid var(--butter);padding-top:16px}
+.steps p{margin-top:8px;color:var(--soft)}
+
+/* Review */
+.review{background:var(--blue);color:#fff}
+.review :focus-visible{outline-color:#fff}
+.review blockquote{font:900 clamp(40px,5.6vw,72px)/1 var(--display);max-width:30ch;text-wrap:balance}
+.review p{margin:20px 0 28px}
+.review .btn{background:#fff;color:var(--blue);border-color:#fff}
+.review .btn:hover{background:var(--butter);border-color:var(--butter);color:var(--ink)}
+.review .btn.line{background:none;color:#fff}
+.review .btn.line:hover{background:#fff;color:var(--blue)}
+
+/* Big orders */
+.big .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 72px}
+.big p{margin:12px 0 22px;max-width:52ch}
+
+footer{background:var(--ink);color:#f3efe7;padding-block:48px}
+footer .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.6fr);gap:32px 56px}
+footer p+p{margin-top:6px}
+footer .demo{margin-top:36px;padding-top:18px;border-top:1px solid #ffffff2e;font-size:15px;color:#c9c2b6}
+footer :focus-visible{outline-color:var(--butter)}
+
+@media(max-width:820px){
+  html{scroll-padding-top:112px}
+  header .wrap{flex-wrap:wrap;gap:6px 16px}
+  nav{order:3;width:100%;justify-content:space-between;gap:12px}
+  nav a{font-size:16px}
+  .pitch,.box .wrap,.big .wrap,.steps,footer .cols{grid-template-columns:minmax(0,1fr)}
+  .box img{order:-1}
+  .more ul{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:640px){
+  .hero img{height:34vh}
+  .tabs{display:flex;flex-wrap:wrap;gap:8px;border:0}
+  .tabs button{border:2px solid var(--line);border-radius:6px;padding:8px 14px}
+  .tabs [aria-selected=true]{background:var(--butter)}
+  .bake{grid-template-columns:minmax(0,1fr);padding-top:20px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Barely Buns, back to top"><small>barely</small>BUNS</a>
+    <nav aria-label="Main">
+      <a href="#menu">Menu</a>
+      <a href="#order">Ordering</a>
+      <a href="#large">Large orders</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="https://shop.bakesy.app/order-request/new/1a33861d-4b1b-459e-8793-f46ef1471eff">Order</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Photos are copies from the bakery's current Bakesy shop. Replace with new photography before launch. -->
+  <section class="hero">
+    <img src="assets/photos/hero-croissant-tray.avif" width="1846" height="689" alt="A tray of hand-rolled croissants on a wooden bench, ready for the oven">
+    <div class="wrap pitch">
+      <h1>Croissants, cinnamon rolls and sourdough from a Springfield home bakery</h1>
+      <div>
+        <p>Made with organic flour and French butter. Order a day ahead and pick up Thursday to Saturday.</p>
+        <div class="acts">
+          <a class="btn" href="https://shop.bakesy.app/order-request/new/1a33861d-4b1b-459e-8793-f46ef1471eff">Order for pickup</a>
+          <a class="btn line" href="#menu">See the menu</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu">
+    <div class="wrap">
+      <div class="head">
+        <h2>The lineup</h2>
+        <p>Pick a bake to see the price, what goes in it and the allergens.</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Bakes" hidden>
+        <button role="tab" id="t-croissant" aria-controls="croissant">Croissant</button>
+        <button role="tab" id="t-cinnamon" aria-controls="cinnamon">Cinnamon roll</button>
+        <button role="tab" id="t-sourdough" aria-controls="sourdough">Sourdough</button>
+        <button role="tab" id="t-scone" aria-controls="scone">Chocolate scone</button>
+        <button role="tab" id="t-sables" aria-controls="sables">Sablés</button>
+      </div>
+
+      <article class="bake" id="croissant">
+        <img src="assets/photos/croissant.avif" width="400" height="400" alt="Three glossy, deep golden croissants on a plate">
+        <div>
+          <h3>Croissant</h3>
+          <p class="price">$4.50</p>
+          <p>Crisp outside, light and buttery in the middle. The one to start with.</p>
+          <dl>
+            <div><dt>Made with</dt><dd>Organic wheat flour, French butter, cream</dd></div>
+            <div><dt>Allergens</dt><dd>Wheat, dairy, eggs</dd></div>
+          </dl>
+          <a class="btn" href="https://shop.bakesy.app/b/barely-buns/products/croissant">Order croissants</a>
+        </div>
+      </article>
+
+      <article class="bake" id="cinnamon">
+        <img src="assets/photos/cinnamon-roll.avif" width="400" height="400" alt="Glazed cinnamon rolls on a baking tray">
+        <div>
+          <h3>Cinnamon roll</h3>
+          <p class="price">$4.50</p>
+          <p>Rolled from layered dough, so the edges turn crisp and the centre stays soft. Finished with a light vanilla glaze.</p>
+          <dl>
+            <div><dt>Made with</dt><dd>Organic wheat flour, butter, cinnamon, molasses, green cardamom</dd></div>
+            <div><dt>Allergens</dt><dd>Wheat, dairy</dd></div>
+          </dl>
+          <a class="btn" href="https://shop.bakesy.app/b/barely-buns/products/cinnamon-roll">Order cinnamon rolls</a>
+        </div>
+      </article>
+
+      <article class="bake" id="sourdough">
+        <img src="assets/photos/sourdough.avif" width="400" height="400" alt="A sourdough loaf cut open to show its airy crumb">
+        <div>
+          <h3>Sourdough loaf</h3>
+          <p class="price">$10.00</p>
+          <p>Baked to order, with an open crumb and a mild tang. Ask about add-ins for an extra charge.</p>
+          <dl>
+            <div><dt>Made with</dt><dd>Organic wheat flour, water, salt</dd></div>
+            <div><dt>Size</dt><dd>About 1 lb</dd></div>
+            <div><dt>Allergens</dt><dd>Wheat</dd></div>
+          </dl>
+          <a class="btn" href="https://shop.bakesy.app/b/barely-buns/products/sourdough-loaf">Order sourdough</a>
+        </div>
+      </article>
+
+      <article class="bake" id="scone">
+        <img src="assets/photos/chocolate-scone.avif" width="400" height="400" alt="Four triangular chocolate scones on baking paper">
+        <div>
+          <h3>Chocolate scone</h3>
+          <p class="price">$4.00</p>
+          <p>Crumbly and buttery, with dark chocolate and only a little sugar.</p>
+          <dl>
+            <div><dt>Made with</dt><dd>Organic wheat flour, butter, 60% dark chocolate, buttermilk</dd></div>
+            <div><dt>Allergens</dt><dd>Wheat, dairy, soy, eggs</dd></div>
+          </dl>
+          <a class="btn" href="https://shop.bakesy.app/b/barely-buns/products/chocolate-scone">Order scones</a>
+        </div>
+      </article>
+
+      <article class="bake" id="sables">
+        <img src="assets/photos/sables.avif" width="400" height="400" alt="Four round, pale golden sablé cookies on a plate">
+        <div>
+          <h3>Sablés</h3>
+          <p class="price">$5.00 for 4</p>
+          <p>French butter cookies that crumble as you bite, with a pinch of green cardamom.</p>
+          <dl>
+            <div><dt>Made with</dt><dd>Organic wheat flour, butter, vanilla, green cardamom</dd></div>
+            <div><dt>Size</dt><dd>Pack of 4, or a tray of 20 for $20.00</dd></div>
+            <div><dt>Allergens</dt><dd>Wheat, dairy, eggs</dd></div>
+          </dl>
+          <a class="btn" href="https://shop.bakesy.app/b/barely-buns/products/sables-cookies-4-pack">Order sablés</a>
+        </div>
+      </article>
+
+      <div class="more">
+        <h3>Also on the menu</h3>
+        <ul>
+          <li>Twice-baked almond croissant <b>$7.50</b></li>
+          <li>Almond twist <b>$3.50</b></li>
+          <li>Brioche breakfast bun <b>$4.50</b></li>
+          <li>Sweet bread <b>$6.00</b></li>
+          <li>Dresden stollen <b>$12.50</b></li>
+          <li>Custom breads <b>from $24.00</b></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="box">
+    <div class="wrap">
+      <div>
+        <h2>The Barely Buns Box</h2>
+        <p class="price">$100 for 39 pieces</p>
+        <p>A bit of everything, for the office, a brunch or a full house.</p>
+        <ul>
+          <li><b>12</b> almond twists</li>
+          <li><b>12</b> sablés</li>
+          <li><b>6</b> cinnamon rolls</li>
+          <li><b>5</b> croissants</li>
+          <li><b>4</b> chocolate scones</li>
+        </ul>
+        <a class="btn" href="https://shop.bakesy.app/b/barely-buns/products/barely-buns-box">Order a box</a>
+      </div>
+      <img loading="lazy" src="assets/photos/buns-box.avif" width="400" height="400" alt="A box packed with rows of croissants, scones, cinnamon rolls, almond twists and cookies">
+    </div>
+  </section>
+
+  <section id="order">
+    <div class="wrap">
+      <h2>How ordering works</h2>
+      <ol class="steps">
+        <li><h3>Order a day ahead</h3><p>Choose your bakes and a pickup time online. The minimum order is $11.</p></li>
+        <li><h3>Pay your way</h3><p>Use a Square payment link, or pay by card or cash.</p></li>
+        <li><h3>Pick up in Springfield</h3><p>Thursday to Saturday, 8am to 6:30pm, at your scheduled time.</p></li>
+      </ol>
+      <a class="btn" href="https://shop.bakesy.app/order-request/new/1a33861d-4b1b-459e-8793-f46ef1471eff">Start an order</a>
+    </div>
+  </section>
+
+  <section class="review">
+    <div class="wrap">
+      <blockquote>“Best part they were STILL WARM! Will be ordering again.”</blockquote>
+      <p>Jamie, verified order. Rated 5 out of 5 across 5 ratings.</p>
+      <div class="acts">
+        <button class="btn" id="share" type="button">Tell a friend</button>
+        <a class="btn line" href="https://shop.bakesy.app/b/barely-buns/reviews">Read the reviews</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="big" id="large">
+    <div class="wrap">
+      <div>
+        <h2>Large and custom orders</h2>
+        <p>Burger buns, bagels, Bavarian pretzels, focaccia, pull-apart rolls and more, from $24. Email what you need, how many and when.</p>
+        <a class="btn" href="mailto:bunsbarely@gmail.com?subject=Large%20or%20custom%20order">Email about an order</a>
+      </div>
+      <div>
+        <h2>Wholesale is on the way</h2>
+        <p>Run a café, shop or restaurant? Wholesale isn’t open yet. Send a note and you’ll hear when it is.</p>
+        <a class="btn line" href="mailto:bunsbarely@gmail.com?subject=Wholesale%20interest">Register interest</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <p><strong>Barely Buns</strong></p>
+        <p>Springfield, Illinois</p>
+        <p><a href="mailto:bunsbarely@gmail.com">bunsbarely@gmail.com</a></p>
+        <p>Barely Buns on Facebook</p>
+      </div>
+      <div>
+        <p><strong>Pickup hours</strong></p>
+        <p>Thursday to Saturday</p>
+        <p>8am to 6:30pm, by appointment</p>
+      </div>
+      <div>
+        <p><strong>Home kitchen notice</strong></p>
+        <p>Products are produced in a home kitchen not subject to public health inspection that may also process common food allergens. If you have safety concerns, contact your local health department.</p>
+      </div>
+    </div>
+    <p class="demo">Demo site. Menu, prices and photos come from the current Barely Buns shop and may change.</p>
+  </div>
+</footer>
+
+<script>
+{
+  // Lineup picker. Without JavaScript every bake simply shows in a list.
+  const list = document.querySelector('.tabs');
+  const tabs = [...list.children];
+  const pick = (tab, focus) => {
+    for (const t of tabs) {
+      const on = t === tab;
+      t.setAttribute('aria-selected', on);
+      t.tabIndex = on ? 0 : -1;
+      const panel = document.getElementById(t.getAttribute('aria-controls'));
+      panel.setAttribute('role', 'tabpanel');
+      panel.setAttribute('aria-labelledby', t.id);
+      panel.hidden = !on;
+    }
+    if (focus) tab.focus();
+  };
+  list.hidden = false;
+  list.addEventListener('click', e => { const t = e.target.closest('button'); if (t) pick(t); });
+  list.addEventListener('keydown', e => {
+    const i = tabs.indexOf(document.activeElement);
+    const to = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
+    if (to === undefined) return;
+    e.preventDefault();
+    pick(tabs[(to + tabs.length) % tabs.length], true);
+  });
+  pick(tabs[0]);
+
+  // Share sheet on phones, copied link everywhere else.
+  const share = document.getElementById('share');
+  share.addEventListener('click', async () => {
+    const url = location.href.split('#')[0];
+    if (navigator.share) {
+      try { await navigator.share({ title: 'Barely Buns', text: 'Croissants and bread from a Springfield home bakery', url }); return; }
+      catch (e) { if (e.name === 'AbortError') return; }
+    }
+    try { await navigator.clipboard.writeText(url); share.textContent = 'Link copied'; }
+    catch { share.textContent = 'Copy the link from your address bar'; }
+    setTimeout(() => { share.textContent = 'Tell a friend'; }, 2500);
+  });
+}
+</script>
+</body>
+</html>
